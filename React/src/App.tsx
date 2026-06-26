@@ -1,4 +1,3 @@
-import React from 'react';
 import 'devextreme/dist/css/dx.fluent.blue.light.css';
 import './App.css';
 import HtmlEditor, { Toolbar, ToolbarItem, Command } from 'devextreme-react/html-editor';
