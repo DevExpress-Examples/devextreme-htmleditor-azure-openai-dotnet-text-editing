@@ -1,18 +1,36 @@
-import { useCallback, useState } from 'react';
+import 'devextreme/dist/css/dx.fluent.blue.light.css';
 import './App.css';
-import 'devextreme/dist/css/dx.material.blue.light.compact.css';
-import Button from 'devextreme-react/button';
+import HtmlEditor, { Toolbar, ToolbarItem, Command } from 'devextreme-react/html-editor';
+import { markup, extractKeywordsPrompt } from './data.ts';
+import { aiIntegration } from './service.ts';
 
-function App(): JSX.Element {
-  var [count, setCount] = useState<number>(0);
-  const clickHandler = useCallback(() => {
-    setCount((prev) => prev + 1);
-  }, [setCount]);
+export default function App() {
   return (
-    <div className="main">
-      <Button text={`Click count: ${count}`} onClick={clickHandler} />
-    </div>
+      <HtmlEditor
+          height={530}
+          defaultValue={markup}
+          aiIntegration={aiIntegration}
+      >
+        <Toolbar>
+          <ToolbarItem name="ai">
+            <Command name="summarize" />
+            <Command name="proofread" />
+            <Command name="expand" />
+            <Command name="shorten" />
+            <Command name="changeStyle" />
+            <Command name="changeTone" />
+            <Command name="translate" />
+            <Command name="askAI" />
+            <Command
+                name="custom"
+                text="Extract Keywords"
+                prompt={extractKeywordsPrompt}
+            />
+          </ToolbarItem>
+          <ToolbarItem name="separator" />
+          <ToolbarItem name="undo" />
+          <ToolbarItem name="redo" />
+        </Toolbar>
+      </HtmlEditor>
   );
 }
-
-export default App;
