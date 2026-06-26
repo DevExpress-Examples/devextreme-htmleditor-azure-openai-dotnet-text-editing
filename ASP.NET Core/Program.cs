@@ -1,6 +1,13 @@
+using System;
+using System.ClientModel;
+using Azure.AI.OpenAI;
 using Microsoft.AspNetCore.Builder;
+using Microsoft.AspNetCore.Hosting;
+using Microsoft.Extensions.AI;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
+using Microsoft.Extensions.Options;
+using TextEditingServer.Configuration;
 
 namespace ASP_NET_Core;
 public class Program {
@@ -11,6 +18,18 @@ public class Program {
         builder.Services
             .AddControllersWithViews()
             .AddJsonOptions(options => options.JsonSerializerOptions.PropertyNamingPolicy = null);
+
+        builder.Services
+            .AddOptions<AzureOpenAIOptions>()
+            .Bind(builder.Configuration.GetSection(AzureOpenAIOptions.SectionName))
+            .ValidateOnStart();
+
+        builder.Services.AddSingleton<IChatClient>(sp => {
+            var opts = sp.GetRequiredService<IOptions<AzureOpenAIOptions>>().Value;
+            var client = new AzureOpenAIClient(new Uri(opts.Endpoint), new ApiKeyCredential(opts.ApiKey));
+            return client.GetChatClient(opts.ModelName).AsIChatClient();
+        });
+
 
         var app = builder.Build();
 
