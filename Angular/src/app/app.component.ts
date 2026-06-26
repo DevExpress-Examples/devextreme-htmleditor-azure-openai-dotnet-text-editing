@@ -1,22 +1,27 @@
 import { Component, ChangeDetectionStrategy } from '@angular/core';
-import { DxButtonModule, DxButtonTypes } from 'devextreme-angular/ui/button';
+import { DxHtmlEditorModule, type DxHtmlEditorTypes } from 'devextreme-angular/ui/html-editor';
+import type { AIIntegration } from 'devextreme-angular/common/ai-integration';
+import { Service } from './app.service';
+import { AiService } from '../ai/ai.service';
 
 @Component({
     selector: 'app-root',
-    imports: [DxButtonModule],
+    imports: [DxHtmlEditorModule],
     templateUrl: './app.component.html',
     changeDetection: ChangeDetectionStrategy.Eager,
     styleUrls: ['./app.component.scss'],
+    providers: [Service, AiService],
 })
 export class AppComponent {
-  title = 'Angular';
+  aiIntegration: AIIntegration;
 
-  counter = 0;
+  extractKeywordsPrompt: DxHtmlEditorTypes.AICustomCommand['prompt'];
 
-  buttonText = 'Click count: 0';
+  valueContent: string;
 
-  onClick(_e: DxButtonTypes.ClickEvent): void {
-    this.counter++;
-    this.buttonText = `Click count: ${this.counter}`;
+  constructor(service: Service, aiService: AiService) {
+    this.extractKeywordsPrompt = service.getPrompt();
+    this.valueContent = service.getMarkup();
+    this.aiIntegration = aiService.getAiIntegration();
   }
 }
