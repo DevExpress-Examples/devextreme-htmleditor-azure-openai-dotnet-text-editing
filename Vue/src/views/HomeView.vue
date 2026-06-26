@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import HomeContent from '../components/HomeContent.vue';
+import HtmlEditorComponent from '../components/HtmlEditorComponent.vue';
 </script>
 
 <template>
-  <HomeContent text="Count"/>
+  <HtmlEditorComponent text="Count"/>
 </template>
 

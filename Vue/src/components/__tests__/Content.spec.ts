@@ -1,11 +1,11 @@
 import { describe, it, expect } from 'vitest';
 
 import { mount } from '@vue/test-utils';
-import Content from '../HomeContent.vue';
+import HtmlEditorComponent from '../HtmlEditorComponent.vue';
 
 describe('Content', () => {
   it('renders properly', () => {
-    const wrapper = mount(Content, { props: { text: 'count' } });
+    const wrapper = mount(HtmlEditorComponent, { props: { text: 'count' } });
     expect(wrapper.text()).toContain('count');
   });
 });
