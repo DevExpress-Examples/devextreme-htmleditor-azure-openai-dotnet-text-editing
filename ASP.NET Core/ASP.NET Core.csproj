@@ -18,6 +18,7 @@
       <JSFiles Include="$(NodeModulesDir)jquery\dist\jquery.min.js" />
       <JSFiles Include="$(NodeModulesDir)bootstrap\dist\js\bootstrap.min.js" />
       <JSFiles Include="$(NodeModulesDir)devextreme-dist\js\dx.all.js" />
+      <JSFiles Include="$(NodeModulesDir)devextreme-dist\js\dx.ai-integration.js" />
       <JSFiles Include="$(NodeModulesDir)devextreme-dist\js\dx.aspnet.mvc.js" />
       <JSFiles Include="$(NodeModulesDir)devextreme-aspnet-data\js\dx.aspnet.data.js" />
     </ItemGroup>
