@@ -51,8 +51,12 @@ To run the backend, follow the instructions in [TextEditingServer README](TextEd
 
 ## Documentation
 
-- [DevExtreme HTML Editor](https://js.devexpress.com/Documentation/Guide/UI_Components/HtmlEditor/Overview/)
+- [DevExtreme HTML Editor Overview](https://js.devexpress.com/Documentation/Guide/UI_Components/HtmlEditor/Overview/)
 - [DevExtreme HTML Editor AI Integration](https://js.devexpress.com/Documentation/ApiReference/UI_Components/dxHtmlEditor/Configuration/#aiIntegration)
+
+## More Examples
+- [DevExtreme Form - Azure OpenAI (.NET) Integration](https://github.com/DevExpress-Examples/devextreme-form-smart-ai-paste-azure-openai-dotnet)
+- [DevExtreme Chat - Azure OpenAI (.NET) Integration](https://github.com/DevExpress-Examples/devextreme-chat-ai-integration-azure-openai-dotnet)
 
 <!-- feedback -->
 ## Does This Example Address Your Development Requirements/Objectives?
