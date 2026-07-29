@@ -35,17 +35,17 @@ To run the backend, follow the instructions in [TextEditingServer README](TextEd
 
 ## Files to Review
 
-- **Angular**:
+- **Angular**
   - [app.component.ts](Angular/src/app/app.component.ts)
   - [app.component.html](Angular/src/app/app.component.html)
-- **React**:
+- **React**
   - [App.tsx](React/src/App.tsx)
-- **Vue**:
+- **Vue**
   - [App.vue](Vue/src/App.vue)
-  - [Home.vue](Vue/src/views/Home.vue)
-- **jQuery**:
-  - [index.html](jQuery/index.html)
-  - [index.js](jQuery/index.js)
+  - [HtmlEditorComponent.vue](Vue/src/components/HtmlEditorComponent.vue)
+- **jQuery**
+  - [index.html](jQuery/src/index.html)
+  - [index.js](jQuery/src/index.js)
 - **ASP.NET Core**
     - [Index.cshtml](ASP.NET%20Core/Views/Home/Index.cshtml)
 
