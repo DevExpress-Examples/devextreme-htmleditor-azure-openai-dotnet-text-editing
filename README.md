@@ -33,6 +33,27 @@ When a user selects text and clicks an AI command, the editor sends a prompt to 
 
 To run the backend, follow the instructions in [TextEditingServer README](TextEditingServer/README.md).
 
+## Files to Review
+
+- **Angular**:
+  - [app.component.ts](Angular/src/app/app.component.ts)
+  - [app.component.html](Angular/src/app/app.component.html)
+- **React**:
+  - [App.tsx](React/src/App.tsx)
+- **Vue**:
+  - [App.vue](Vue/src/App.vue)
+  - [Home.vue](Vue/src/views/Home.vue)
+- **jQuery**:
+  - [index.html](jQuery/index.html)
+  - [index.js](jQuery/index.js)
+- **ASP.NET Core**
+    - [Index.cshtml](ASP.NET%20Core/Views/Home/Index.cshtml)
+
+## Documentation
+
+- [DevExtreme HTML Editor](https://js.devexpress.com/Documentation/Guide/UI_Components/HtmlEditor/Overview/)
+- [DevExtreme HTML Editor AI Integration](https://js.devexpress.com/Documentation/ApiReference/UI_Components/dxHtmlEditor/Configuration/#aiIntegration)
+
 <!-- feedback -->
 ## Does This Example Address Your Development Requirements/Objectives?
 
