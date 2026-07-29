@@ -4,7 +4,7 @@
 [![](https://img.shields.io/badge/📖_How_to_use_DevExpress_Examples-e9f6fc?style=flat-square)](https://docs.devexpress.com/GeneralInformation/403183)
 [![](https://img.shields.io/badge/💬_Leave_Feedback-feecdd?style=flat-square)](#does-this-example-address-your-development-requirementsobjectives)
 <!-- default badges end -->
-# DevExtreme HTML Editor - Text Editing using Azure OpenAI (.NET)
+# DevExtreme HTML Editor - Text Editing - Azure OpenAI Integration (.NET)
 
 This example integrates the [DevExtreme HTML Editor](https://js.devexpress.com/Documentation/Guide/UI_Components/HtmlEditor/Overview/) with [Azure OpenAI](https://azure.microsoft.com/en-us/pricing/details/azure-openai/) for text editing using a minimal ASP.NET Web API backend.
 
