@@ -10,7 +10,7 @@ This example integrates the [DevExtreme HTML Editor](https://js.devexpress.com/D
 
 ![HTML Editor with AI toolbar item opened](images/htmleditor-ai-text-editing.png)
 
-The default "ai" HTML Editor [toolbar](https://js.devexpress.com/Documentation/ApiReference/UI_Components/dxHtmlEditor/Configuration/toolbar/) item includes the following predefined commands:
+The default **ai** HTML Editor [toolbar](https://js.devexpress.com/Documentation/ApiReference/UI_Components/dxHtmlEditor/Configuration/toolbar/) item includes the following text-related commands:
 
 - Summarize
 - Proofread
@@ -19,15 +19,15 @@ The default "ai" HTML Editor [toolbar](https://js.devexpress.com/Documentation/A
 - Change style
 - Change tone
 - Translate
-- Ask AI (allows users to run their own prompts to alter HTML Editor content)
+- Ask AI (allows users to run their own prompts to change HTML Editor content)
 
-You can add a custom command to the "ai" item. In this example, the custom command is "Extract Keywords".
+You can add a custom command to the **ai** item. In this example, the custom command is **Extract Keywords**.
 
 ## Implementation Details
 
-The HTML Editor is configured with an [aiIntegration](https://js.devexpress.com/Documentation/ApiReference/UI_Components/dxHtmlEditor/Configuration/#aiIntegration) instance and an AI [toolbar](https://js.devexpress.com/Documentation/ApiReference/UI_Components/dxHtmlEditor/Configuration/toolbar/) group.
+The HTML Editor contains an [aiIntegration](https://js.devexpress.com/Documentation/ApiReference/UI_Components/dxHtmlEditor/Configuration/#aiIntegration) instance and an AI [toolbar](https://js.devexpress.com/Documentation/ApiReference/UI_Components/dxHtmlEditor/Configuration/toolbar/) group.
 
-When a user selects text and clicks an AI command, the editor sends a prompt to the `AIIntegration.sendRequest` handler. The handler forwards the request to the ASP.NET Web API backend ([TextEditingServer](TextEditingServer/README.md)) that calls Azure OpenAI and returns the result.
+When a user selects text and picks an AI command, the editor sends a prompt to the `AIIntegration.sendRequest` handler. The handler forwards the request to the ASP.NET Web API backend ([TextEditingServer](TextEditingServer/README.md)) that calls Azure OpenAI and returns the result.
 
 ## Run the Server
 
