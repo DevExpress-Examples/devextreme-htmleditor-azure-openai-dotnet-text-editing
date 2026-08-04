@@ -4,47 +4,60 @@
 [![](https://img.shields.io/badge/📖_How_to_use_DevExpress_Examples-e9f6fc?style=flat-square)](https://docs.devexpress.com/GeneralInformation/403183)
 [![](https://img.shields.io/badge/💬_Leave_Feedback-feecdd?style=flat-square)](#does-this-example-address-your-development-requirementsobjectives)
 <!-- default badges end -->
-# DevExtreme Examples Template
+# DevExtreme HTML Editor - Text Editing - Azure OpenAI Integration (.NET)
 
-This is the repository template for creating new examples. 
+This example integrates the [DevExtreme HTML Editor](https://js.devexpress.com/Documentation/Guide/UI_Components/HtmlEditor/Overview/) with [Azure OpenAI](https://azure.microsoft.com/en-us/pricing/details/azure-openai/) using an ASP.NET Web API backend.
 
-![Example image](images/image-template.png)
+![HTML Editor with AI toolbar item opened](images/htmleditor-ai-text-editing.png)
 
-Use **DevExtreme _Product_ - _Task_** template for a title. 
+The default **ai** HTML Editor [toolbar](https://js.devexpress.com/Documentation/ApiReference/UI_Components/dxHtmlEditor/Configuration/toolbar/) item includes the following text-related commands:
 
-Describe the solved task in this section.
+- Summarize
+- Proofread
+- Expand
+- Shorten
+- Change style
+- Change tone
+- Translate
+- Ask AI (allows users to run their own prompts to change HTML Editor content)
 
-Put a screenshot/gif that illustrates the result here.
+You can add a custom command to the **ai** item. In this example, the custom command is **Extract Keywords**.
 
-Then, add implementation details (steps, code snippets, and other technical information in a free form), or add a link to an existing document with implementation details. 
+## Implementation Details
+
+The HTML Editor contains an [aiIntegration](https://js.devexpress.com/Documentation/ApiReference/UI_Components/dxHtmlEditor/Configuration/#aiIntegration) instance and an AI [toolbar](https://js.devexpress.com/Documentation/ApiReference/UI_Components/dxHtmlEditor/Configuration/toolbar/) group.
+
+When a user selects text and picks an AI command, the DevExtreme HTML Editor sends a prompt to the `AIIntegration.sendRequest` handler. The handler forwards the request to the ASP.NET Web API backend ([TextEditingServer](TextEditingServer/README.md)) which then calls Azure OpenAI and returns results.
+
+## Run the Server
+
+To run the backend, review the following document: [TextEditingServer README](TextEditingServer/README.md).
 
 ## Files to Review
 
 - **Angular**
-    - [app.component.html](Angular/src/app/app.component.html)
-    - [app.component.ts](Angular/src/app/app.component.ts)
+  - [app.component.ts](Angular/src/app/app.component.ts)
+  - [app.component.html](Angular/src/app/app.component.html)
 - **React**
-    - [App.tsx](React/src/App.tsx)
+  - [App.tsx](React/src/App.tsx)
 - **Vue**
-    - [App.vue](Vue/src/App.vue)
-    - [Home.vue](Vue/src/components/HomeContent.vue)
+  - [App.vue](Vue/src/App.vue)
+  - [HtmlEditorComponent.vue](Vue/src/components/HtmlEditorComponent.vue)
 - **jQuery**
-    - [index.html](jQuery/src/index.html)
-    - [index.js](jQuery/src/index.js)
-- **ASP.NET Core**    
+  - [index.html](jQuery/src/index.html)
+  - [index.js](jQuery/src/index.js)
+- **ASP.NET Core**
     - [Index.cshtml](ASP.NET%20Core/Views/Home/Index.cshtml)
 
 ## Documentation
 
-- link
-- link
-- ...
+- [DevExtreme HTML Editor Overview](https://js.devexpress.com/Documentation/Guide/UI_Components/HtmlEditor/Overview/)
+- [DevExtreme HTML Editor AI Integration](https://js.devexpress.com/Documentation/ApiReference/UI_Components/dxHtmlEditor/Configuration/#aiIntegration)
 
 ## More Examples
+- [DevExtreme Form - Azure OpenAI (.NET) Integration](https://github.com/DevExpress-Examples/devextreme-form-smart-ai-paste-azure-openai-dotnet)
+- [DevExtreme Chat - Azure OpenAI (.NET) Integration](https://github.com/DevExpress-Examples/devextreme-chat-ai-integration-azure-openai-dotnet)
 
-- link
-- link
-- ...
 <!-- feedback -->
 ## Does This Example Address Your Development Requirements/Objectives?
 
