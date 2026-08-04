@@ -6,7 +6,7 @@
 <!-- default badges end -->
 # DevExtreme HTML Editor - Text Editing - Azure OpenAI Integration (.NET)
 
-This example integrates the [DevExtreme HTML Editor](https://js.devexpress.com/Documentation/Guide/UI_Components/HtmlEditor/Overview/) with [Azure OpenAI](https://azure.microsoft.com/en-us/pricing/details/azure-openai/) for text editing using a minimal ASP.NET Web API backend.
+This example integrates the [DevExtreme HTML Editor](https://js.devexpress.com/Documentation/Guide/UI_Components/HtmlEditor/Overview/) with [Azure OpenAI](https://azure.microsoft.com/en-us/pricing/details/azure-openai/) using an ASP.NET Web API backend.
 
 ![HTML Editor with AI toolbar item opened](images/htmleditor-ai-text-editing.png)
 
@@ -27,11 +27,11 @@ You can add a custom command to the **ai** item. In this example, the custom com
 
 The HTML Editor contains an [aiIntegration](https://js.devexpress.com/Documentation/ApiReference/UI_Components/dxHtmlEditor/Configuration/#aiIntegration) instance and an AI [toolbar](https://js.devexpress.com/Documentation/ApiReference/UI_Components/dxHtmlEditor/Configuration/toolbar/) group.
 
-When a user selects text and picks an AI command, the editor sends a prompt to the `AIIntegration.sendRequest` handler. The handler forwards the request to the ASP.NET Web API backend ([TextEditingServer](TextEditingServer/README.md)) that calls Azure OpenAI and returns the result.
+When a user selects text and picks an AI command, the DevExtreme HTML Editor sends a prompt to the `AIIntegration.sendRequest` handler. The handler forwards the request to the ASP.NET Web API backend ([TextEditingServer](TextEditingServer/README.md)) which then calls Azure OpenAI and returns results.
 
 ## Run the Server
 
-To run the backend, follow the instructions in [TextEditingServer README](TextEditingServer/README.md).
+To run the backend, review the following document: [TextEditingServer README](TextEditingServer/README.md).
 
 ## Files to Review
 
