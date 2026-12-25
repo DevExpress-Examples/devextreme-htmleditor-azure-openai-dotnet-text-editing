@@ -1,5 +1,6 @@
-import { Component, ChangeDetectionStrategy } from '@angular/core';
-import { DxHtmlEditorModule, type DxHtmlEditorTypes } from 'devextreme-angular/ui/html-editor';
+import { Component } from '@angular/core';
+import { DxHtmlEditorModule } from 'devextreme-angular';
+import type { DxHtmlEditorTypes } from 'devextreme-angular/ui/html-editor';
 import type { AIIntegration } from 'devextreme-angular/common/ai-integration';
 import { Service } from './app.service';
 import { AiService } from '../ai/ai.service';
@@ -8,7 +9,6 @@ import { AiService } from '../ai/ai.service';
     selector: 'app-root',
     imports: [DxHtmlEditorModule],
     templateUrl: './app.component.html',
-    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrls: ['./app.component.scss'],
     providers: [Service, AiService],
 })
