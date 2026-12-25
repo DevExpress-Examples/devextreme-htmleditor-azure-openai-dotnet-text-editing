@@ -33,7 +33,7 @@ import {
   DxToolbarItem,
   DxCommand,
 } from 'devextreme-vue/html-editor';
-import 'devextreme/dist/css/dx.fluent.blue.light.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.css';
 import { markup, extractKeywordsPrompt } from '../data.ts';
 import { aiIntegration } from '../service.ts';
 </script>
