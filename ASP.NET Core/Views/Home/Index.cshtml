@@ -73,16 +73,6 @@
         },
     });
 
-    $(() => {
-        aiService = new AzureOpenAI({
-            dangerouslyAllowBrowser: true,
-            deployment,
-            endpoint,
-            apiVersion,
-            apiKey,
-        });
-    });
-
     const markup = `
         <h2>
             <img src="/assets/HtmlEditor.svg" alt="HtmlEditor" />
